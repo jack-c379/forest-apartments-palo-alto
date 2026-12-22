@@ -1,0 +1,554 @@
+{
+  "meta": {
+    "title": "Forest Apartments, Palo Alto — Corporate Travel Housing Guide",
+    "subtitle": "Furnished rental options compiled from Kathy Phung (Forest Apartments) for travel desk planning",
+    "location": "Palo Alto, CA",
+    "currency": "USD",
+    "rent_basis": "monthly",
+    "compiled_date": "2026-12-22",
+    "source_summary": "Compiled from 4-message Gmail thread 'apartment pricing' (4 Dec – 21 Dec 2026 IST) with Kathy Phung, plus billing context from December 2026 invoice thread for 1005#9 Cowper St.",
+    "landlord": {
+      "name": "Kathy Phung",
+      "company": "Forest Apartments",
+      "phone": "(408) 504-2495",
+      "email": "kathyphung@sbcglobal.net"
+    },
+    "included_in_rent": [
+      "Fully furnished",
+      "Fully equipped kitchen",
+      "Water",
+      "Electricity",
+      "Gas",
+      "Garbage",
+      "Wi-Fi",
+      "TV",
+      "Heating",
+      "Air conditioning (AC)"
+    ],
+    "landlord_quote": {
+      "text": "Here are the pictures links for some group of apartments, all apartments are complete furnished with fully equipped kitchen, rent include all utilities water electric & gas and garbage, WiFi, TV, heating and AC",
+      "date": "2026-12-21"
+    }
+  },
+  "properties": [
+    {
+      "id": "555-forest",
+      "address": "555 Forest Ave, Palo Alto, CA",
+      "short_name": "555 Forest Ave",
+      "neighborhood_note": "Downtown Palo Alto — one-level townhouses with private courtyards"
+    },
+    {
+      "id": "543-545-forest",
+      "address": "543–545 Forest Ave, Palo Alto, CA",
+      "short_name": "543–545 Forest Ave",
+      "neighborhood_note": "Downtown Palo Alto — 4-plex (543) and multi-unit house (545)"
+    },
+    {
+      "id": "cowper-addison",
+      "address": "1001–1005 Cowper St & 500 Addison Ave, Palo Alto, CA",
+      "short_name": "1001–1005 Cowper & 500 Addison",
+      "neighborhood_note": "Downtown Palo Alto — 1005 Cowper has a separate entrance through the right fence gate and up porch stairs to upstairs units"
+    },
+    {
+      "id": "225-ramona",
+      "address": "225 Ramona St, Palo Alto, CA",
+      "short_name": "225 Ramona",
+      "neighborhood_note": "Palo Alto — photos not yet sent"
+    },
+    {
+      "id": "465-oxford",
+      "address": "465 Oxford Ave, Palo Alto, CA",
+      "short_name": "465 Oxford Ave",
+      "neighborhood_note": "Palo Alto — free laundry washer/dryer noted; photos not yet sent"
+    },
+    {
+      "id": "hawthorne",
+      "address": "359–357 Hawthorne Ave, Palo Alto, CA",
+      "short_name": "359–357 Hawthorne Ave",
+      "neighborhood_note": "Palo Alto — landlord offered to send info if interested; no pricing or photos yet"
+    }
+  ],
+  "units": [
+    {
+      "id": "1001-b",
+      "unit_label": "1001 #B Cowper",
+      "property_id": "cowper-addison",
+      "address": "1001 Cowper St, Palo Alto, CA",
+      "category": "Studio",
+      "beds": 0,
+      "baths": 1,
+      "type_description": "Studio / 1 bath with kitchenette",
+      "monthly_rent": 2750,
+      "previous_rent": null,
+      "highlights": ["Kitchenette", "AC", "New kitchen and bath (per album title)"],
+      "notes": "Added in 21 Dec email (not in 4 Dec list).",
+      "has_photos": true,
+      "photo_count": 19,
+      "collage": "collages/1001-b.jpg",
+      "gallery_folders": ["1001_B"],
+      "album_links": [
+        { "label": "1001#B Cowper: studio", "url": "https://photos.app.goo.gl/fRhpDvyJscFd89iE8" }
+      ],
+      "discrepancy": null
+    },
+    {
+      "id": "1005-8",
+      "unit_label": "1005 #8 Cowper",
+      "property_id": "cowper-addison",
+      "address": "1005 Cowper St, Palo Alto, CA",
+      "category": "Studio",
+      "beds": 0,
+      "baths": 1,
+      "type_description": "Upstairs studio / 1 bath",
+      "monthly_rent": 2850,
+      "previous_rent": null,
+      "highlights": ["Separate entrance via right fence gate", "Kitchenette"],
+      "notes": "Upstairs studio.",
+      "has_photos": true,
+      "photo_count": 11,
+      "collage": "collages/1005-8.jpg",
+      "gallery_folders": ["1005_8"],
+      "album_links": [
+        { "label": "1005#8 Cowper: studio", "url": "https://photos.app.goo.gl/uSBVF2GSSooStrSA6" }
+      ],
+      "discrepancy": null
+    },
+    {
+      "id": "1005-6",
+      "unit_label": "1005 #6 Cowper",
+      "property_id": "cowper-addison",
+      "address": "1005 Cowper St, Palo Alto, CA",
+      "category": "Studio",
+      "beds": 0,
+      "baths": 1,
+      "type_description": "Upstairs studio / 1 bath",
+      "monthly_rent": 3000,
+      "previous_rent": null,
+      "highlights": ["AC", "Hardwood floors", "Downtown location (per album title)"],
+      "notes": "Upstairs studio with kitchenette and dining area.",
+      "has_photos": true,
+      "photo_count": 9,
+      "collage": "collages/1005-6.jpg",
+      "gallery_folders": ["1005_6"],
+      "album_links": [
+        { "label": "1005#6 Cowper: studio", "url": "https://photos.app.goo.gl/zSNe26juNmNF6wZv7" }
+      ],
+      "discrepancy": null
+    },
+    {
+      "id": "1005-4",
+      "unit_label": "1005 #4 Cowper",
+      "property_id": "cowper-addison",
+      "address": "1005 Cowper St, Palo Alto, CA",
+      "category": "Studio",
+      "beds": 0,
+      "baths": 1,
+      "type_description": "Large attic studio / 1 bath, queen + full bed",
+      "monthly_rent": 3200,
+      "previous_rent": null,
+      "highlights": ["1 queen bed + 1 full bed", "Fully equipped kitchenette", "Desk / workspace visible"],
+      "notes": "Large upstairs attic studio.",
+      "has_photos": true,
+      "photo_count": 18,
+      "collage": "collages/1005-4.jpg",
+      "gallery_folders": ["1005_4"],
+      "album_links": [
+        { "label": "1005#4 Cowper: attic studio", "url": "https://photos.app.goo.gl/9FzKryRDwWCEQX7CA" }
+      ],
+      "discrepancy": null
+    },
+    {
+      "id": "1005-7",
+      "unit_label": "1005 #7 Cowper",
+      "property_id": "cowper-addison",
+      "address": "1005 Cowper St, Palo Alto, CA",
+      "category": "Studio",
+      "beds": 0,
+      "baths": 1,
+      "type_description": "Large upstairs studio / 1 bath",
+      "monthly_rent": 3300,
+      "previous_rent": null,
+      "highlights": ["AC", "Hardwood floors", "Bright windows (per album title)"],
+      "notes": "Large upstairs studio with living area and kitchenette.",
+      "has_photos": true,
+      "photo_count": 11,
+      "collage": "collages/1005-7.jpg",
+      "gallery_folders": ["1005_7"],
+      "album_links": [
+        { "label": "1005#7 Cowper: studio", "url": "https://photos.app.goo.gl/vCYEQaWHY6EWyp6Y6" }
+      ],
+      "discrepancy": null
+    },
+    {
+      "id": "1005-9",
+      "unit_label": "1005 #9 Cowper",
+      "property_id": "cowper-addison",
+      "address": "1005 Cowper St, Palo Alto, CA",
+      "category": "Studio / 1BR (TBD)",
+      "beds": 1,
+      "baths": 1,
+      "type_description": "Studio per email; album title says 1 bed / 1 bath",
+      "monthly_rent": 3300,
+      "previous_rent": null,
+      "highlights": ["AC", "Hardwood floors", "Desk visible", "Laundry visible in album"],
+      "notes": "Harsh previously stayed here (30 Nov – 9 Dec 2026 per Kathy's invoice emails).",
+      "has_photos": true,
+      "photo_count": 17,
+      "collage": "collages/1005-9.jpg",
+      "gallery_folders": ["1005_9"],
+      "album_links": [
+        { "label": "1005#9 Cowper", "url": "https://photos.app.goo.gl/Av6CinsX3tBCeUcb7" }
+      ],
+      "discrepancy": "Grouped with upstairs studios in email, but album title says '1bedrm/1bath'."
+    },
+    {
+      "id": "500-1",
+      "unit_label": "500 #1 Addison",
+      "property_id": "cowper-addison",
+      "address": "500 Addison Ave, Palo Alto, CA",
+      "category": "Studio",
+      "beds": 0,
+      "baths": 1,
+      "type_description": "Studio / 1 bath",
+      "monthly_rent": 3300,
+      "previous_rent": 3400,
+      "highlights": ["AC", "Hardwood floors", "Downtown location (per album title)"],
+      "notes": "Quoted at $3,300/mo on 21 Dec (was $3,400/mo on 4 Dec).",
+      "has_photos": true,
+      "photo_count": 17,
+      "collage": "collages/500-1.jpg",
+      "gallery_folders": ["500_1"],
+      "album_links": [
+        { "label": "500#1 Addison: studio", "url": "https://photos.app.goo.gl/N4qFosMrm73ADXUW9" }
+      ],
+      "discrepancy": "Rent changed from $3,400 (4 Dec) to $3,300 (21 Dec) without explanation."
+    },
+    {
+      "id": "543-ab",
+      "unit_label": "543 #A & #B Forest",
+      "property_id": "543-545-forest",
+      "address": "543 Forest Ave, Palo Alto, CA",
+      "category": "1 Bedroom",
+      "beds": 1,
+      "baths": 1,
+      "type_description": "1 bed / 1 bath in 4-plex",
+      "monthly_rent": 3500,
+      "previous_rent": null,
+      "highlights": ["AC", "Hardwood floors", "Downtown location (per #B album title)", "Laundry area visible in #B"],
+      "notes": "Photos only confirmed for #B (8 photos).",
+      "has_photos": true,
+      "photo_count": 8,
+      "collage": "collages/543-b.jpg",
+      "gallery_folders": ["543_AB_b"],
+      "album_links": [
+        { "label": "543#B Forest: 1 bed / 1 bath", "url": "https://photos.app.goo.gl/FySMp6eKF3e3AD4J9" }
+      ],
+      "discrepancy": "One of the two links Kathy sent for 543 #A & #B points to 545#2B (a different 2BR unit). No album clearly shows #A."
+    },
+    {
+      "id": "500-2",
+      "unit_label": "500 #2 Addison",
+      "property_id": "cowper-addison",
+      "address": "500 Addison Ave, Palo Alto, CA",
+      "category": "Studio / 1BR (TBD)",
+      "beds": 1,
+      "baths": 1,
+      "type_description": "1 bed / 1 bath per email; album title says studio",
+      "monthly_rent": 3500,
+      "previous_rent": null,
+      "highlights": ["Living area with sofa & dining table", "Downtown location (per album title)"],
+      "notes": "Clarify whether layout is a true 1-bedroom or studio.",
+      "has_photos": true,
+      "photo_count": 13,
+      "collage": "collages/500-2.jpg",
+      "gallery_folders": ["500_2"],
+      "album_links": [
+        { "label": "500#2 Addison", "url": "https://photos.app.goo.gl/snFJAd5X4xLM7iUa8" }
+      ],
+      "discrepancy": "Email says 1 bed / 1 bath, but album title says 'studio/1bath Downtown'."
+    },
+    {
+      "id": "465-oxford-b",
+      "unit_label": "465 Oxford #B",
+      "property_id": "465-oxford",
+      "address": "465 Oxford Ave, Palo Alto, CA",
+      "category": "1 Bedroom",
+      "beds": 1,
+      "baths": 1,
+      "type_description": "1 bed / 1 bath with free laundry washer/dryer",
+      "monthly_rent": 3700,
+      "previous_rent": null,
+      "highlights": ["Free laundry washer/dryer"],
+      "notes": "Mentioned on 4 Dec; left out of 21 Dec photo email.",
+      "has_photos": false,
+      "photo_count": 0,
+      "collage": null,
+      "gallery_folders": [],
+      "album_links": [],
+      "discrepancy": "No photos sent."
+    },
+    {
+      "id": "543-c",
+      "unit_label": "543 #C Forest",
+      "property_id": "543-545-forest",
+      "address": "543 Forest Ave, Palo Alto, CA",
+      "category": "1 Bedroom",
+      "beds": 1,
+      "baths": 1,
+      "type_description": "1 bed / 1 bath, 2nd floor",
+      "monthly_rent": 3800,
+      "previous_rent": null,
+      "highlights": ["2nd floor", "Parking (per album title)", "AC", "Hardwood floors", "Desk visible"],
+      "notes": "In the 543 Forest 4-plex.",
+      "has_photos": true,
+      "photo_count": 17,
+      "collage": "collages/543-c.jpg",
+      "gallery_folders": ["543_C"],
+      "album_links": [
+        { "label": "543#C Forest: 1 bed / 1 bath", "url": "https://photos.app.goo.gl/ZCqi1MZo4zMoW8Jq5" }
+      ],
+      "discrepancy": null
+    },
+    {
+      "id": "465-oxford-a",
+      "unit_label": "465 Oxford #A",
+      "property_id": "465-oxford",
+      "address": "465 Oxford Ave, Palo Alto, CA",
+      "category": "1 Bedroom",
+      "beds": 1,
+      "baths": 1,
+      "type_description": "1 bed / 1 bath with free laundry washer/dryer",
+      "monthly_rent": 3800,
+      "previous_rent": null,
+      "highlights": ["Free laundry washer/dryer"],
+      "notes": "Mentioned on 4 Dec; left out of 21 Dec photo email.",
+      "has_photos": false,
+      "photo_count": 0,
+      "collage": null,
+      "gallery_folders": [],
+      "album_links": [],
+      "discrepancy": "No photos sent."
+    },
+    {
+      "id": "543-d",
+      "unit_label": "543 #D Forest",
+      "property_id": "543-545-forest",
+      "address": "543 Forest Ave, Palo Alto, CA",
+      "category": "1 Bedroom",
+      "beds": 1,
+      "baths": 1,
+      "type_description": "1 bed / 1 bath, 2nd floor with balcony",
+      "monthly_rent": 3900,
+      "previous_rent": null,
+      "highlights": ["Private balcony with table & chairs", "2nd floor", "AC", "Hardwood floors"],
+      "notes": "In the 543 Forest 4-plex.",
+      "has_photos": true,
+      "photo_count": 17,
+      "collage": "collages/543-d.jpg",
+      "gallery_folders": ["543_D"],
+      "album_links": [
+        { "label": "543#D Forest: 1 bed / 1 bath with balcony", "url": "https://photos.app.goo.gl/G4UaWGAJUXKpyDhx8" }
+      ],
+      "discrepancy": null
+    },
+    {
+      "id": "545-2a",
+      "unit_label": "545 #2A Forest",
+      "property_id": "543-545-forest",
+      "address": "545 Forest Ave, Palo Alto, CA",
+      "category": "1 Bedroom",
+      "beds": 1,
+      "baths": 1,
+      "type_description": "1 bed / 1 bath, 2nd floor",
+      "monthly_rent": 4200,
+      "previous_rent": null,
+      "highlights": ["2nd floor", "AC", "Hardwood floors", "Downtown location (per album title)"],
+      "notes": "24 photos available.",
+      "has_photos": true,
+      "photo_count": 24,
+      "collage": "collages/545-2a.jpg",
+      "gallery_folders": ["545_2A"],
+      "album_links": [
+        { "label": "545#2A Forest: 1 bed / 1 bath", "url": "https://photos.app.goo.gl/4ojs2RE2ifarjGoy7" }
+      ],
+      "discrepancy": null
+    },
+    {
+      "id": "225-ramona",
+      "unit_label": "225 Ramona",
+      "property_id": "225-ramona",
+      "address": "225 Ramona St, Palo Alto, CA",
+      "category": "1 Bedroom",
+      "beds": 1,
+      "baths": 1,
+      "type_description": "1 bed / 1 bath",
+      "monthly_rent": 4200,
+      "previous_rent": null,
+      "highlights": ["1 bed / 1 bath"],
+      "notes": "Mentioned on 4 Dec; left out of 21 Dec photo email.",
+      "has_photos": false,
+      "photo_count": 0,
+      "collage": null,
+      "gallery_folders": [],
+      "album_links": [],
+      "discrepancy": "No photos sent."
+    },
+    {
+      "id": "555-1br",
+      "unit_label": "555 #1 & #11 Forest",
+      "property_id": "555-forest",
+      "address": "555 Forest Ave, Palo Alto, CA",
+      "category": "1 Bedroom",
+      "beds": 1,
+      "baths": 1,
+      "type_description": "1 bed / 1 bath one-level townhouse with courtyard",
+      "monthly_rent": 4500,
+      "previous_rent": null,
+      "highlights": ["One-level townhouse", "Private courtyard", "Carport (#1)", "Hardwood & granite (#11)", "AC"],
+      "notes": "Two separate albums covering #1 (21 photos) and #11 (18 photos).",
+      "has_photos": true,
+      "photo_count": 39,
+      "collage": "collages/555-1br.jpg",
+      "gallery_folders": ["555_1br_a", "555_1br_b"],
+      "album_links": [
+        { "label": "555#1 Forest: 1 bed townhouse", "url": "https://photos.app.goo.gl/qSdgLhtBdFAB5uMo7" },
+        { "label": "555#11 Forest: 1 bed townhouse", "url": "https://photos.app.goo.gl/ykMt9EqxhXZ6UhTg7" }
+      ],
+      "discrepancy": null
+    },
+    {
+      "id": "545-2b",
+      "unit_label": "545 #2B Forest",
+      "property_id": "543-545-forest",
+      "address": "545 Forest Ave, Palo Alto, CA",
+      "category": "2 Bedroom",
+      "beds": 2,
+      "baths": 1,
+      "type_description": "Small 2 bed / 1 bath, 2nd floor",
+      "monthly_rent": 4500,
+      "previous_rent": null,
+      "highlights": ["2 bedrooms", "2nd floor", "Lowest-priced 2-bedroom option"],
+      "notes": "17 photos available.",
+      "has_photos": true,
+      "photo_count": 17,
+      "collage": "collages/545-2b.jpg",
+      "gallery_folders": ["545_2B"],
+      "album_links": [
+        { "label": "545#2B Forest: 2 bed / 1 bath", "url": "https://photos.app.goo.gl/T5DwbVhZ5j2f2adS8" }
+      ],
+      "discrepancy": null
+    },
+    {
+      "id": "555-2br",
+      "unit_label": "555 #3, #5, #7 & #9 Forest",
+      "property_id": "555-forest",
+      "address": "555 Forest Ave, Palo Alto, CA",
+      "category": "2 Bedroom",
+      "beds": 2,
+      "baths": 1.5,
+      "type_description": "2 bed one-level townhouse with courtyard (#3 & #7: 1.5 bath; #5: 2 bath)",
+      "monthly_rent": 5200,
+      "previous_rent": null,
+      "highlights": ["One-level townhouse", "Private courtyard", "Carport (#3)", "Hardwood (#7)", "Bunk beds visible in #3 & #5", "AC"],
+      "notes": "Albums for #3 (15 photos), #5 (53 photos), and #7 (33 photos). Good for colleagues sharing or needing extra space.",
+      "has_photos": true,
+      "photo_count": 101,
+      "collage": "collages/555-2br.jpg",
+      "gallery_folders": ["555_2br_a", "555_2br_b", "555_2br_c"],
+      "album_links": [
+        { "label": "555#3 Forest: 2 bed townhouse", "url": "https://photos.app.goo.gl/STNKPbM4SmEqzmR97" },
+        { "label": "555#5 Forest: 2 bed townhouse", "url": "https://photos.app.goo.gl/T2Y4woHf4J3w9fUBA" },
+        { "label": "555#7 Forest: 2 bed townhouse (also linked for #9)", "url": "https://photos.app.goo.gl/JNQaMqCm3JnPrqjB9" }
+      ],
+      "discrepancy": "Link sent for #9 is a duplicate of the #7 album; no separate album for #9."
+    },
+    {
+      "id": "1001-a",
+      "unit_label": "1001 #A Cowper",
+      "property_id": "cowper-addison",
+      "address": "1001 Cowper St, Palo Alto, CA",
+      "category": "2 Bedroom",
+      "beds": 2,
+      "baths": 2,
+      "type_description": "Large 2 bed / 2 bath, newly remodeled modern kitchen",
+      "monthly_rent": 5200,
+      "previous_rent": 6000,
+      "highlights": ["2 full baths", "Newly remodeled modern kitchen", "55 photos", "Two beds visible in living room"],
+      "notes": "Quoted at $5,200/mo on 21 Dec (was $6,000/mo on 4 Dec).",
+      "has_photos": true,
+      "photo_count": 55,
+      "collage": "collages/1001-a.jpg",
+      "gallery_folders": ["1001_A"],
+      "album_links": [
+        { "label": "1001#A Cowper: 2 bed / 2 bath", "url": "https://photos.app.goo.gl/GvbAZbFtjv9RVzov7" }
+      ],
+      "discrepancy": "Rent changed from $6,000 (4 Dec) to $5,200 (21 Dec) without explanation."
+    },
+    {
+      "id": "545-1",
+      "unit_label": "545 #1 Forest",
+      "property_id": "543-545-forest",
+      "address": "545 Forest Ave, Palo Alto, CA",
+      "category": "2 Bedroom",
+      "beds": 2,
+      "baths": 1,
+      "type_description": "Large 2 bed / 1 bath with private washer/dryer",
+      "monthly_rent": 5500,
+      "previous_rent": null,
+      "highlights": ["Private washer/dryer", "Parking (per album title)", "AC", "Hardwood floors", "Downtown location"],
+      "notes": "Highest-priced option, includes in-unit private laundry.",
+      "has_photos": true,
+      "photo_count": 24,
+      "collage": "collages/545-1.jpg",
+      "gallery_folders": ["545_1"],
+      "album_links": [
+        { "label": "545#1 Forest: 2 bed / 1 bath", "url": "https://photos.app.goo.gl/ivHrgtndVfPss2P36" }
+      ],
+      "discrepancy": null
+    }
+  ],
+  "unpriced_or_incomplete": [
+    {
+      "option": "359–357 Hawthorne Ave",
+      "detail": "Kathy said 'will send you information, if you interest at this location'. No pricing or photos sent."
+    },
+    {
+      "option": "1005 Cowper #5",
+      "detail": "Only covered by 4 Dec range '#4 to #9 ... $3,000–$3,500'; omitted from 21 Dec list and not priced separately."
+    }
+  ],
+  "discrepancies": [
+    "1001#A Cowper rent changed from $6,000/month (4 Dec) to $5,200/month (21 Dec) without explanation.",
+    "500#1 Addison rent changed from $3,400/month (4 Dec) to $3,300/month (21 Dec) without explanation.",
+    "1001#B Cowper ($2,750/month) appears only in the 21 Dec email.",
+    "555#9 Forest link is a duplicate of the 555#7 album; no separate photos for #9.",
+    "543 #A & #B Forest: one of the two links is the 545#2B album (a 2BR unit); #A has no dedicated album.",
+    "1005#9 Cowper is listed with upstairs studios in email, but its album title says 1 bedroom / 1 bath.",
+    "500#2 Addison is listed as 1 bedroom / 1 bath in email, but its album title says studio / 1 bath.",
+    "225 Ramona and 465 Oxford (#A, #B) were omitted from the 21 Dec photo reply.",
+    "Several Google Photos albums carry photo dates going back years, so current furnishings may differ.",
+    "Payment / invoicing watch-out: in the Dec 2026 invoice thread for 1005#9, Kathy asked to be paid by Zelle or check and declined to share bank details for ACH."
+  ],
+  "clarification_questions": {
+    "for_landlord": [
+      "Which units are currently available, and on what dates? Can several units be held together for a group of colleagues?",
+      "Are monthly rents prorated for shorter stays? What is the minimum stay, and are weekly or nightly rates offered?",
+      "Are there any additional charges on top of rent (security deposit, cleaning fee, transient/occupancy taxes)? Are linens, towels, and kitchen basics included?",
+      "What are the cancellation and early-departure terms?",
+      "Please confirm current monthly rent for 1001#A ($6,000 vs $5,200) and 500#1 ($3,400 vs $3,300).",
+      "Please send photos for 225 Ramona, 465 Oxford #A & #B, 543#A, and 555#9, plus details and pricing for 359–357 Hawthorne Ave and 1005#5.",
+      "Please confirm whether 1005#9 and 500#2 are studios or true 1-bedroom layouts.",
+      "How many people can each unit sleep, and what are the bed sizes? Are the bunk beds in the 555 townhouses extra sleeping space?",
+      "Is parking included for every unit, how many spaces per unit, and which units have a carport?",
+      "What is the laundry setup (in-unit, shared on-site, or nearby) for each unit?",
+      "How far is each address from downtown Palo Alto, Palo Alto Caltrain station, and the office colleagues will visit?",
+      "Can Forest Apartments invoice the company directly, provide a signed W-9, and accept ACH/wire (or only Zelle/check)?",
+      "What are the check-in / check-out times and key handover process?"
+    ],
+    "for_travel_desk_or_harsh": [
+      "Which office or client site should be used to judge commute distance?",
+      "Should units without photos yet (225 Ramona, 465 Oxford, Hawthorne) remain on the shortlist?",
+      "Will colleagues typically book full-month stays or shorter trips (1–2 weeks)?"
+    ]
+  }
+}
