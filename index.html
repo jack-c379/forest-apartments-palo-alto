@@ -138,7 +138,7 @@ footer{padding:30px 0 110px;color:var(--muted);font-size:13px;border-top:1px sol
 <body>
 <header class="top"><div class="wrap">
   <div class="brand"><div class="logo"></div><div><b>Forest Apartments</b><span>Palo Alto travel housing</span></div></div>
-  <nav><a href="#browse">Browse Units</a><a href="#compare">Compare</a><a href="#watchouts">Watch-Outs</a><a href="#questions">Follow-Up Questions</a></nav>
+  <nav><a href="#browse">Browse Units</a><a href="#compare">Compare</a><a href="#questions">Follow-Up Questions</a></nav>
 </div></header>
 
 <main class="wrap">
@@ -181,16 +181,10 @@ footer{padding:30px 0 110px;color:var(--muted);font-size:13px;border-top:1px sol
     <p class="sub">All 20 priced units. Click a column heading to sort.</p>
     <div class="tablewrap"><table id="ptable"><thead><tr>
       <th class="sortable" data-k="unit_label">Unit</th><th class="sortable" data-k="address">Address</th><th class="sortable" data-k="category">Layout</th>
-      <th class="sortable" data-k="beds">Bed / bath</th><th class="sortable" data-k="monthly_rent">Monthly rent</th><th class="sortable" data-k="photo_count">Photos</th><th>Notes / watch-outs</th>
+      <th class="sortable" data-k="beds">Bed / bath</th><th class="sortable" data-k="monthly_rent">Monthly rent</th><th class="sortable" data-k="photo_count">Photos</th><th>Notes</th>
     </tr></thead><tbody></tbody></table></div>
     <h3 style="margin-top:26px">Unpriced / pending options</h3>
     <div class="tablewrap"><table id="utable" style="min-width:420px"><thead><tr><th>Option</th><th>Status</th></tr></thead><tbody></tbody></table></div>
-  </section>
-
-  <section id="watchouts">
-    <h2>Discrepancies &amp; billing watch-outs</h2>
-    <p class="sub">Points where Kathy’s emails, pricing and photo albums don’t line up, plus a payment note.</p>
-    <div class="watch" id="watch"></div>
   </section>
 
   <section id="questions">
@@ -253,7 +247,6 @@ function init(){
 
   renderTable();
   $('#utable tbody').innerHTML = D.unpriced_or_incomplete.map(o=>'<tr><td><b>'+esc(o.option)+'</b></td><td>'+esc(o.detail)+'</td></tr>').join('');
-  $('#watch').innerHTML = D.discrepancies.map(t=>'<div class="w'+(/(zelle|payment|ach)/i.test(t)?' pay':'')+'">'+esc(t)+'</div>').join('');
 
   let checked = {}; try { checked = JSON.parse(localStorage.getItem('fa_checks')||'{}'); } catch(e){}
   const qlist = (arr, pre) => arr.map((q,i)=>{ const k=pre+i; return '<li class="'+(checked[k]?'done':'')+'"><input type="checkbox" data-k="'+k+'" '+(checked[k]?'checked':'')+'><span>'+esc(q)+'</span></li>'; }).join('');
@@ -295,8 +288,6 @@ function render(){
       '<div class="rent">'+money(u.monthly_rent)+' <small>/mo</small></div>' + (u.has_photos ? '<div class="pc">'+u.photo_count+' photos in album'+(u.photo_count>1?'s':'')+'</div>' : '') + '</div>' +
       '<div class="body"><h3>'+esc(u.unit_label)+'</h3><p class="addr">'+esc(u.address)+'</p><p class="type">'+esc(u.type_description)+'</p>' +
       '<div class="tags"><span class="tag">'+esc(u.category)+'</span>'+(u.highlights||[]).slice(0,4).map(h=>'<span class="tag">'+esc(h)+'</span>').join('')+'</div>' +
-      (u.previous_rent ? '<p class="addr">Previously quoted '+money(u.previous_rent)+'/mo</p>' : '') +
-      (u.discrepancy ? '<div class="disc">⚠ '+esc(u.discrepancy)+'</div>' : '') +
       '<div class="actions"><button class="btn ghost" data-act="detail">Details</button><button class="btn '+(on?'on':'ghost')+'" data-act="pick">'+(on?'✓ Shortlisted':'+ Shortlist')+'</button></div></div></article>';
   }).join('') : '<p>No units match these filters.</p>';
 }
@@ -328,9 +319,8 @@ function openDetail(id){
   lbList = imgs; lbTitle = u.unit_label;
   const prop = D.properties.find(p=>p.id===u.property_id);
   $('#detailsheet').innerHTML = '<button class="close" data-close aria-label="Close">×</button><p class="eyebrow">'+esc(u.category)+'</p><h2>'+esc(u.unit_label)+'</h2><p class="addr">'+esc(u.address)+'</p>' +
-    '<div class="kv"><div><small>Monthly rent</small><b>'+money(u.monthly_rent)+'</b>'+(u.previous_rent?' <s style="color:var(--muted)">'+money(u.previous_rent)+'</s>':'')+'</div><div><small>Layout</small><b>'+esc(layout(u))+'</b></div><div><small>Photos in album(s)</small><b>'+(u.has_photos?u.photo_count:'None sent')+'</b></div><div><small>Property</small><b>'+esc(prop?prop.short_name:'')+'</b></div></div>' +
+    '<div class="kv"><div><small>Monthly rent</small><b>'+money(u.monthly_rent)+'</b>'+'</div><div><small>Layout</small><b>'+esc(layout(u))+'</b></div><div><small>Photos in album(s)</small><b>'+(u.has_photos?u.photo_count:'None sent')+'</b></div><div><small>Property</small><b>'+esc(prop?prop.short_name:'')+'</b></div></div>' +
     '<p>'+esc(u.type_description)+'</p>' +
-    (u.discrepancy ? '<div class="disc">⚠ '+esc(u.discrepancy)+'</div>' : '') +
     (imgs.length ? '<div class="gal">' + imgs.map((p,i)=>'<img loading="lazy" src="'+P(p)+'" data-lb="'+i+'" alt="'+esc(u.unit_label)+(i===0&&u.collage?' overview collage':' photo')+'">').join('') + '</div>' + (u.collage?'<p class="addr" style="font-size:13px">First image is the overview collage; tap any image to enlarge.</p>':'') : '<div class="nophoto" style="padding:30px;background:#E9E4D8;border-radius:12px">No photos sent for this unit yet.</div>') +
     '<h3>Highlights</h3><div class="tags">'+(u.highlights||[]).map(h=>'<span class="tag">'+esc(h)+'</span>').join('')+'</div>' +
     (u.notes ? '<h3>Notes</h3><p>'+esc(u.notes)+'</p>' : '') +
@@ -343,7 +333,7 @@ function openDetail(id){
 
 function openCompare(){
   const list = picked.map(id=>units.find(u=>u.id===id));
-  $('#cmpsheet').innerHTML = '<button class="close" data-close aria-label="Close">×</button><h2>Side-by-side comparison</h2><div class="cmp">' + list.map(u=>{ const c=coverOf(u); return '<div class="cmpcol">'+(c?'<img src="'+P(c)+'" alt="">':'<div class="nophoto" style="aspect-ratio:4/3;background:#E9E4D8;border-radius:10px">No photos yet</div>')+'<h3>'+esc(u.unit_label)+'</h3><div class="rent" style="position:static;display:inline-block">'+money(u.monthly_rent)+' <small>/mo</small></div><dl><dt>Address</dt><dd>'+esc(u.address)+'</dd><dt>Layout</dt><dd>'+esc(u.category)+' · '+esc(layout(u))+'</dd><dt>Description</dt><dd>'+esc(u.type_description)+'</dd><dt>Highlights</dt><dd>'+esc((u.highlights||[]).join(', '))+'</dd><dt>Photos</dt><dd>'+(u.has_photos?u.photo_count+' in album(s)':'None sent')+'</dd>'+(u.notes?'<dt>Notes</dt><dd>'+esc(u.notes)+'</dd>':'')+(u.discrepancy?'<dt>Watch-out</dt><dd class="disc">'+esc(u.discrepancy)+'</dd>':'')+'</dl><div class="actions"><button class="btn ghost" data-detail="'+u.id+'">Details</button><button class="btn ghost" data-unpick="'+u.id+'">Remove</button></div></div>'; }).join('') + '</div>';
+  $('#cmpsheet').innerHTML = '<button class="close" data-close aria-label="Close">×</button><h2>Side-by-side comparison</h2><div class="cmp">' + list.map(u=>{ const c=coverOf(u); return '<div class="cmpcol">'+(c?'<img src="'+P(c)+'" alt="">':'<div class="nophoto" style="aspect-ratio:4/3;background:#E9E4D8;border-radius:10px">No photos yet</div>')+'<h3>'+esc(u.unit_label)+'</h3><div class="rent" style="position:static;display:inline-block">'+money(u.monthly_rent)+' <small>/mo</small></div><dl><dt>Address</dt><dd>'+esc(u.address)+'</dd><dt>Layout</dt><dd>'+esc(u.category)+' · '+esc(layout(u))+'</dd><dt>Description</dt><dd>'+esc(u.type_description)+'</dd><dt>Highlights</dt><dd>'+esc((u.highlights||[]).join(', '))+'</dd><dt>Photos</dt><dd>'+(u.has_photos?u.photo_count+' in album(s)':'None sent')+'</dd>'+(u.notes?'<dt>Notes</dt><dd>'+esc(u.notes)+'</dd>':'')+'</dl><div class="actions"><button class="btn ghost" data-detail="'+u.id+'">Details</button><button class="btn ghost" data-unpick="'+u.id+'">Remove</button></div></div>'; }).join('') + '</div>';
   $('#detail').classList.remove('show');
   $('#cmpmodal').classList.add('show'); document.body.style.overflow='hidden';
 }
@@ -372,7 +362,7 @@ let tx=null; $('#lb').addEventListener('touchstart', e=>{tx=e.touches[0].clientX
 let tsort = {k:'monthly_rent', dir:1};
 function renderTable(){
   const list = [...units].sort((a,b)=>{ const x=a[tsort.k], y=b[tsort.k]; return (typeof x==='number' ? x-y : String(x).localeCompare(String(y))) * tsort.dir; });
-  $('#ptable tbody').innerHTML = list.map(u=>'<tr><td><a href="#" data-row="'+u.id+'"><b>'+esc(u.unit_label)+'</b></a></td><td>'+esc(u.address)+'</td><td>'+esc(u.category)+'</td><td>'+esc(layout(u))+'</td><td>'+money(u.monthly_rent)+(u.previous_rent?' <s style="color:var(--muted)">'+money(u.previous_rent)+'</s>':'')+'</td><td>'+(u.has_photos?u.photo_count:'—')+'</td><td style="font-size:13px">'+esc(u.discrepancy||u.notes||'')+'</td></tr>').join('');
+  $('#ptable tbody').innerHTML = list.map(u=>'<tr><td><a href="#" data-row="'+u.id+'"><b>'+esc(u.unit_label)+'</b></a></td><td>'+esc(u.address)+'</td><td>'+esc(u.category)+'</td><td>'+esc(layout(u))+'</td><td>'+money(u.monthly_rent)+'</td><td>'+(u.has_photos?u.photo_count:'—')+'</td><td style="font-size:13px">'+esc(u.notes||'')+'</td></tr>').join('');
   $('#ptable').onclick = e => { const r = e.target.closest('[data-row]'); if (r) { e.preventDefault(); openDetail(r.dataset.row); } };
 }
 document.querySelectorAll('#ptable th.sortable').forEach(th => th.onclick = () => { const k=th.dataset.k; if (tsort.k===k) tsort.dir*=-1; else tsort={k,dir:1}; renderTable(); });

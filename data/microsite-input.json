@@ -84,7 +84,7 @@
         "AC",
         "New kitchen and bath (per album title)"
       ],
-      "notes": "Added in 21 Dec email (not in 4 Dec list).",
+      "notes": "",
       "has_photos": true,
       "photo_count": 19,
       "collage": "collages/1001-b.jpg",
@@ -230,7 +230,7 @@
       "category": "Studio / 1BR (TBD)",
       "beds": 1,
       "baths": 1,
-      "type_description": "Studio per email; album title says 1 bed / 1 bath",
+      "type_description": "Studio / 1 bedroom — layout to be confirmed",
       "monthly_rent": 3300,
       "previous_rent": null,
       "highlights": [
@@ -252,7 +252,7 @@
           "url": "https://photos.app.goo.gl/Av6CinsX3tBCeUcb7"
         }
       ],
-      "discrepancy": "Grouped with upstairs studios in email, but album title says '1bedrm/1bath'."
+      "discrepancy": null
     },
     {
       "id": "500-1",
@@ -264,13 +264,13 @@
       "baths": 1,
       "type_description": "Studio / 1 bath",
       "monthly_rent": 3300,
-      "previous_rent": 3400,
+      "previous_rent": null,
       "highlights": [
         "AC",
         "Hardwood floors",
         "Downtown location (per album title)"
       ],
-      "notes": "Quoted at $3,300/mo on 21 Dec (was $3,400/mo on 4 Dec).",
+      "notes": "",
       "has_photos": true,
       "photo_count": 17,
       "collage": "collages/500-1.jpg",
@@ -283,7 +283,7 @@
           "url": "https://photos.app.goo.gl/N4qFosMrm73ADXUW9"
         }
       ],
-      "discrepancy": "Rent changed from $3,400 (4 Dec) to $3,300 (21 Dec) without explanation."
+      "discrepancy": null
     },
     {
       "id": "543-ab",
@@ -315,7 +315,7 @@
           "url": "https://photos.app.goo.gl/FySMp6eKF3e3AD4J9"
         }
       ],
-      "discrepancy": "One of the two links Kathy sent for 543 #A & #B points to 545#2B (a different 2BR unit). No album clearly shows #A."
+      "discrepancy": null
     },
     {
       "id": "500-2",
@@ -325,7 +325,7 @@
       "category": "Studio / 1BR (TBD)",
       "beds": 1,
       "baths": 1,
-      "type_description": "1 bed / 1 bath per email; album title says studio",
+      "type_description": "Studio / 1 bedroom — layout to be confirmed",
       "monthly_rent": 3500,
       "previous_rent": null,
       "highlights": [
@@ -345,7 +345,7 @@
           "url": "https://photos.app.goo.gl/snFJAd5X4xLM7iUa8"
         }
       ],
-      "discrepancy": "Email says 1 bed / 1 bath, but album title says 'studio/1bath Downtown'."
+      "discrepancy": null
     },
     {
       "id": "465-oxford-b",
@@ -361,13 +361,13 @@
       "highlights": [
         "Free laundry washer/dryer"
       ],
-      "notes": "Mentioned on 4 Dec; left out of 21 Dec photo email.",
+      "notes": "Photos not yet sent.",
       "has_photos": false,
       "photo_count": 0,
       "collage": null,
       "gallery_folders": [],
       "album_links": [],
-      "discrepancy": "No photos sent."
+      "discrepancy": null
     },
     {
       "id": "543-c",
@@ -416,13 +416,13 @@
       "highlights": [
         "Free laundry washer/dryer"
       ],
-      "notes": "Mentioned on 4 Dec; left out of 21 Dec photo email.",
+      "notes": "Photos not yet sent.",
       "has_photos": false,
       "photo_count": 0,
       "collage": null,
       "gallery_folders": [],
       "album_links": [],
-      "discrepancy": "No photos sent."
+      "discrepancy": null
     },
     {
       "id": "543-d",
@@ -502,13 +502,13 @@
       "highlights": [
         "1 bed / 1 bath"
       ],
-      "notes": "Mentioned on 4 Dec; left out of 21 Dec photo email.",
+      "notes": "Photos not yet sent.",
       "has_photos": false,
       "photo_count": 0,
       "collage": null,
       "gallery_folders": [],
       "album_links": [],
-      "discrepancy": "No photos sent."
+      "discrepancy": null
     },
     {
       "id": "555-1br",
@@ -617,11 +617,11 @@
           "url": "https://photos.app.goo.gl/T2Y4woHf4J3w9fUBA"
         },
         {
-          "label": "555#7 Forest: 2 bed townhouse (also linked for #9)",
+          "label": "555#7 Forest: 2 bed townhouse",
           "url": "https://photos.app.goo.gl/JNQaMqCm3JnPrqjB9"
         }
       ],
-      "discrepancy": "Link sent for #9 is a duplicate of the #7 album; no separate album for #9."
+      "discrepancy": null
     },
     {
       "id": "1001-a",
@@ -633,14 +633,14 @@
       "baths": 2,
       "type_description": "Large 2 bed / 2 bath, newly remodeled modern kitchen",
       "monthly_rent": 5200,
-      "previous_rent": 6000,
+      "previous_rent": null,
       "highlights": [
         "2 full baths",
         "Newly remodeled modern kitchen",
         "55 photos",
         "Two beds visible in living room"
       ],
-      "notes": "Quoted at $5,200/mo on 21 Dec (was $6,000/mo on 4 Dec).",
+      "notes": "",
       "has_photos": true,
       "photo_count": 55,
       "collage": "collages/1001-a.jpg",
@@ -653,7 +653,7 @@
           "url": "https://photos.app.goo.gl/GvbAZbFtjv9RVzov7"
         }
       ],
-      "discrepancy": "Rent changed from $6,000 (4 Dec) to $5,200 (21 Dec) without explanation."
+      "discrepancy": null
     },
     {
       "id": "545-1",
@@ -696,20 +696,8 @@
     },
     {
       "option": "1005 Cowper #5",
-      "detail": "Only covered by 4 Dec range '#4 to #9 ... $3,000–$3,500'; omitted from 21 Dec list and not priced separately."
+      "detail": "Not priced separately; no photos sent."
     }
-  ],
-  "discrepancies": [
-    "1001#A Cowper rent changed from $6,000/month (4 Dec) to $5,200/month (21 Dec) without explanation.",
-    "500#1 Addison rent changed from $3,400/month (4 Dec) to $3,300/month (21 Dec) without explanation.",
-    "1001#B Cowper ($2,750/month) appears only in the 21 Dec email.",
-    "555#9 Forest link is a duplicate of the 555#7 album; no separate photos for #9.",
-    "543 #A & #B Forest: one of the two links is the 545#2B album (a 2BR unit); #A has no dedicated album.",
-    "1005#9 Cowper is listed with upstairs studios in email, but its album title says 1 bedroom / 1 bath.",
-    "500#2 Addison is listed as 1 bedroom / 1 bath in email, but its album title says studio / 1 bath.",
-    "225 Ramona and 465 Oxford (#A, #B) were omitted from the 21 Dec photo reply.",
-    "Several Google Photos albums carry photo dates going back years, so current furnishings may differ.",
-    "Payment / invoicing watch-out: in the Dec 2026 invoice thread for 1005#9, Kathy asked to be paid by Zelle or check and declined to share bank details for ACH."
   ],
   "clarification_questions": {
     "for_landlord": [
@@ -717,7 +705,6 @@
       "Are monthly rents prorated for shorter stays? What is the minimum stay, and are weekly or nightly rates offered?",
       "Are there any additional charges on top of rent (security deposit, cleaning fee, transient/occupancy taxes)? Are linens, towels, and kitchen basics included?",
       "What are the cancellation and early-departure terms?",
-      "Please confirm current monthly rent for 1001#A ($6,000 vs $5,200) and 500#1 ($3,400 vs $3,300).",
       "Please send photos for 225 Ramona, 465 Oxford #A & #B, 543#A, and 555#9, plus details and pricing for 359–357 Hawthorne Ave and 1005#5.",
       "Please confirm whether 1005#9 and 500#2 are studios or true 1-bedroom layouts.",
       "How many people can each unit sleep, and what are the bed sizes? Are the bunk beds in the 555 townhouses extra sleeping space?",
