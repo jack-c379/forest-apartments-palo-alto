@@ -269,7 +269,7 @@ function init(){
   $('#cbopen').onclick = openCompare;
   $('#cbclear').onclick = () => { picked=[]; savePicked(); render(); renderBar(); };
   render(); renderBar();
-  $('#footer').innerHTML = esc(meta.source_summary) + '<br>Landlord quote (' + esc(meta.landlord_quote.date) + '): “' + esc(meta.landlord_quote.text) + '”<br>Rents are monthly, in USD, as quoted by the landlord. Photos are a web selection from the landlord’s Google Photos albums; open the album links for full sets.';
+  $('#footer').innerHTML = 'Forest Apartments · Palo Alto, CA · Furnished monthly rentals. Contact: ' + esc(L.name) + ' · ' + esc(L.phone) + ' · ' + esc(L.email);
 }
 
 function filtered(){

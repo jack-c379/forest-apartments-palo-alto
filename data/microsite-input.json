@@ -6,7 +6,6 @@
     "currency": "USD",
     "rent_basis": "monthly",
     "compiled_date": "2026-12-22",
-    "source_summary": "Compiled from 4-message Gmail thread 'apartment pricing' (4 Dec – 21 Dec 2026 IST) with Kathy Phung, plus billing context from December 2026 invoice thread for 1005#9 Cowper St.",
     "landlord": {
       "name": "Kathy Phung",
       "company": "Forest Apartments",
@@ -80,14 +79,23 @@
       "type_description": "Studio / 1 bath with kitchenette",
       "monthly_rent": 2750,
       "previous_rent": null,
-      "highlights": ["Kitchenette", "AC", "New kitchen and bath (per album title)"],
+      "highlights": [
+        "Kitchenette",
+        "AC",
+        "New kitchen and bath (per album title)"
+      ],
       "notes": "Added in 21 Dec email (not in 4 Dec list).",
       "has_photos": true,
       "photo_count": 19,
       "collage": "collages/1001-b.jpg",
-      "gallery_folders": ["1001_B"],
+      "gallery_folders": [
+        "1001_B"
+      ],
       "album_links": [
-        { "label": "1001#B Cowper: studio", "url": "https://photos.app.goo.gl/fRhpDvyJscFd89iE8" }
+        {
+          "label": "1001#B Cowper: studio",
+          "url": "https://photos.app.goo.gl/fRhpDvyJscFd89iE8"
+        }
       ],
       "discrepancy": null
     },
@@ -102,14 +110,22 @@
       "type_description": "Upstairs studio / 1 bath",
       "monthly_rent": 2850,
       "previous_rent": null,
-      "highlights": ["Separate entrance via right fence gate", "Kitchenette"],
+      "highlights": [
+        "Separate entrance via right fence gate",
+        "Kitchenette"
+      ],
       "notes": "Upstairs studio.",
       "has_photos": true,
       "photo_count": 11,
       "collage": "collages/1005-8.jpg",
-      "gallery_folders": ["1005_8"],
+      "gallery_folders": [
+        "1005_8"
+      ],
       "album_links": [
-        { "label": "1005#8 Cowper: studio", "url": "https://photos.app.goo.gl/uSBVF2GSSooStrSA6" }
+        {
+          "label": "1005#8 Cowper: studio",
+          "url": "https://photos.app.goo.gl/uSBVF2GSSooStrSA6"
+        }
       ],
       "discrepancy": null
     },
@@ -124,14 +140,23 @@
       "type_description": "Upstairs studio / 1 bath",
       "monthly_rent": 3000,
       "previous_rent": null,
-      "highlights": ["AC", "Hardwood floors", "Downtown location (per album title)"],
+      "highlights": [
+        "AC",
+        "Hardwood floors",
+        "Downtown location (per album title)"
+      ],
       "notes": "Upstairs studio with kitchenette and dining area.",
       "has_photos": true,
       "photo_count": 9,
       "collage": "collages/1005-6.jpg",
-      "gallery_folders": ["1005_6"],
+      "gallery_folders": [
+        "1005_6"
+      ],
       "album_links": [
-        { "label": "1005#6 Cowper: studio", "url": "https://photos.app.goo.gl/zSNe26juNmNF6wZv7" }
+        {
+          "label": "1005#6 Cowper: studio",
+          "url": "https://photos.app.goo.gl/zSNe26juNmNF6wZv7"
+        }
       ],
       "discrepancy": null
     },
@@ -146,14 +171,23 @@
       "type_description": "Large attic studio / 1 bath, queen + full bed",
       "monthly_rent": 3200,
       "previous_rent": null,
-      "highlights": ["1 queen bed + 1 full bed", "Fully equipped kitchenette", "Desk / workspace visible"],
+      "highlights": [
+        "1 queen bed + 1 full bed",
+        "Fully equipped kitchenette",
+        "Desk / workspace visible"
+      ],
       "notes": "Large upstairs attic studio.",
       "has_photos": true,
       "photo_count": 18,
       "collage": "collages/1005-4.jpg",
-      "gallery_folders": ["1005_4"],
+      "gallery_folders": [
+        "1005_4"
+      ],
       "album_links": [
-        { "label": "1005#4 Cowper: attic studio", "url": "https://photos.app.goo.gl/9FzKryRDwWCEQX7CA" }
+        {
+          "label": "1005#4 Cowper: attic studio",
+          "url": "https://photos.app.goo.gl/9FzKryRDwWCEQX7CA"
+        }
       ],
       "discrepancy": null
     },
@@ -168,14 +202,23 @@
       "type_description": "Large upstairs studio / 1 bath",
       "monthly_rent": 3300,
       "previous_rent": null,
-      "highlights": ["AC", "Hardwood floors", "Bright windows (per album title)"],
+      "highlights": [
+        "AC",
+        "Hardwood floors",
+        "Bright windows (per album title)"
+      ],
       "notes": "Large upstairs studio with living area and kitchenette.",
       "has_photos": true,
       "photo_count": 11,
       "collage": "collages/1005-7.jpg",
-      "gallery_folders": ["1005_7"],
+      "gallery_folders": [
+        "1005_7"
+      ],
       "album_links": [
-        { "label": "1005#7 Cowper: studio", "url": "https://photos.app.goo.gl/vCYEQaWHY6EWyp6Y6" }
+        {
+          "label": "1005#7 Cowper: studio",
+          "url": "https://photos.app.goo.gl/vCYEQaWHY6EWyp6Y6"
+        }
       ],
       "discrepancy": null
     },
@@ -190,14 +233,24 @@
       "type_description": "Studio per email; album title says 1 bed / 1 bath",
       "monthly_rent": 3300,
       "previous_rent": null,
-      "highlights": ["AC", "Hardwood floors", "Desk visible", "Laundry visible in album"],
-      "notes": "Harsh previously stayed here (30 Nov – 9 Dec 2026 per Kathy's invoice emails).",
+      "highlights": [
+        "AC",
+        "Hardwood floors",
+        "Desk visible",
+        "Laundry visible in album"
+      ],
+      "notes": "",
       "has_photos": true,
       "photo_count": 17,
       "collage": "collages/1005-9.jpg",
-      "gallery_folders": ["1005_9"],
+      "gallery_folders": [
+        "1005_9"
+      ],
       "album_links": [
-        { "label": "1005#9 Cowper", "url": "https://photos.app.goo.gl/Av6CinsX3tBCeUcb7" }
+        {
+          "label": "1005#9 Cowper",
+          "url": "https://photos.app.goo.gl/Av6CinsX3tBCeUcb7"
+        }
       ],
       "discrepancy": "Grouped with upstairs studios in email, but album title says '1bedrm/1bath'."
     },
@@ -212,14 +265,23 @@
       "type_description": "Studio / 1 bath",
       "monthly_rent": 3300,
       "previous_rent": 3400,
-      "highlights": ["AC", "Hardwood floors", "Downtown location (per album title)"],
+      "highlights": [
+        "AC",
+        "Hardwood floors",
+        "Downtown location (per album title)"
+      ],
       "notes": "Quoted at $3,300/mo on 21 Dec (was $3,400/mo on 4 Dec).",
       "has_photos": true,
       "photo_count": 17,
       "collage": "collages/500-1.jpg",
-      "gallery_folders": ["500_1"],
+      "gallery_folders": [
+        "500_1"
+      ],
       "album_links": [
-        { "label": "500#1 Addison: studio", "url": "https://photos.app.goo.gl/N4qFosMrm73ADXUW9" }
+        {
+          "label": "500#1 Addison: studio",
+          "url": "https://photos.app.goo.gl/N4qFosMrm73ADXUW9"
+        }
       ],
       "discrepancy": "Rent changed from $3,400 (4 Dec) to $3,300 (21 Dec) without explanation."
     },
@@ -234,14 +296,24 @@
       "type_description": "1 bed / 1 bath in 4-plex",
       "monthly_rent": 3500,
       "previous_rent": null,
-      "highlights": ["AC", "Hardwood floors", "Downtown location (per #B album title)", "Laundry area visible in #B"],
+      "highlights": [
+        "AC",
+        "Hardwood floors",
+        "Downtown location (per #B album title)",
+        "Laundry area visible in #B"
+      ],
       "notes": "Photos only confirmed for #B (8 photos).",
       "has_photos": true,
       "photo_count": 8,
       "collage": "collages/543-b.jpg",
-      "gallery_folders": ["543_AB_b"],
+      "gallery_folders": [
+        "543_AB_b"
+      ],
       "album_links": [
-        { "label": "543#B Forest: 1 bed / 1 bath", "url": "https://photos.app.goo.gl/FySMp6eKF3e3AD4J9" }
+        {
+          "label": "543#B Forest: 1 bed / 1 bath",
+          "url": "https://photos.app.goo.gl/FySMp6eKF3e3AD4J9"
+        }
       ],
       "discrepancy": "One of the two links Kathy sent for 543 #A & #B points to 545#2B (a different 2BR unit). No album clearly shows #A."
     },
@@ -256,14 +328,22 @@
       "type_description": "1 bed / 1 bath per email; album title says studio",
       "monthly_rent": 3500,
       "previous_rent": null,
-      "highlights": ["Living area with sofa & dining table", "Downtown location (per album title)"],
+      "highlights": [
+        "Living area with sofa & dining table",
+        "Downtown location (per album title)"
+      ],
       "notes": "Clarify whether layout is a true 1-bedroom or studio.",
       "has_photos": true,
       "photo_count": 13,
       "collage": "collages/500-2.jpg",
-      "gallery_folders": ["500_2"],
+      "gallery_folders": [
+        "500_2"
+      ],
       "album_links": [
-        { "label": "500#2 Addison", "url": "https://photos.app.goo.gl/snFJAd5X4xLM7iUa8" }
+        {
+          "label": "500#2 Addison",
+          "url": "https://photos.app.goo.gl/snFJAd5X4xLM7iUa8"
+        }
       ],
       "discrepancy": "Email says 1 bed / 1 bath, but album title says 'studio/1bath Downtown'."
     },
@@ -278,7 +358,9 @@
       "type_description": "1 bed / 1 bath with free laundry washer/dryer",
       "monthly_rent": 3700,
       "previous_rent": null,
-      "highlights": ["Free laundry washer/dryer"],
+      "highlights": [
+        "Free laundry washer/dryer"
+      ],
       "notes": "Mentioned on 4 Dec; left out of 21 Dec photo email.",
       "has_photos": false,
       "photo_count": 0,
@@ -298,14 +380,25 @@
       "type_description": "1 bed / 1 bath, 2nd floor",
       "monthly_rent": 3800,
       "previous_rent": null,
-      "highlights": ["2nd floor", "Parking (per album title)", "AC", "Hardwood floors", "Desk visible"],
+      "highlights": [
+        "2nd floor",
+        "Parking (per album title)",
+        "AC",
+        "Hardwood floors",
+        "Desk visible"
+      ],
       "notes": "In the 543 Forest 4-plex.",
       "has_photos": true,
       "photo_count": 17,
       "collage": "collages/543-c.jpg",
-      "gallery_folders": ["543_C"],
+      "gallery_folders": [
+        "543_C"
+      ],
       "album_links": [
-        { "label": "543#C Forest: 1 bed / 1 bath", "url": "https://photos.app.goo.gl/ZCqi1MZo4zMoW8Jq5" }
+        {
+          "label": "543#C Forest: 1 bed / 1 bath",
+          "url": "https://photos.app.goo.gl/ZCqi1MZo4zMoW8Jq5"
+        }
       ],
       "discrepancy": null
     },
@@ -320,7 +413,9 @@
       "type_description": "1 bed / 1 bath with free laundry washer/dryer",
       "monthly_rent": 3800,
       "previous_rent": null,
-      "highlights": ["Free laundry washer/dryer"],
+      "highlights": [
+        "Free laundry washer/dryer"
+      ],
       "notes": "Mentioned on 4 Dec; left out of 21 Dec photo email.",
       "has_photos": false,
       "photo_count": 0,
@@ -340,14 +435,24 @@
       "type_description": "1 bed / 1 bath, 2nd floor with balcony",
       "monthly_rent": 3900,
       "previous_rent": null,
-      "highlights": ["Private balcony with table & chairs", "2nd floor", "AC", "Hardwood floors"],
+      "highlights": [
+        "Private balcony with table & chairs",
+        "2nd floor",
+        "AC",
+        "Hardwood floors"
+      ],
       "notes": "In the 543 Forest 4-plex.",
       "has_photos": true,
       "photo_count": 17,
       "collage": "collages/543-d.jpg",
-      "gallery_folders": ["543_D"],
+      "gallery_folders": [
+        "543_D"
+      ],
       "album_links": [
-        { "label": "543#D Forest: 1 bed / 1 bath with balcony", "url": "https://photos.app.goo.gl/G4UaWGAJUXKpyDhx8" }
+        {
+          "label": "543#D Forest: 1 bed / 1 bath with balcony",
+          "url": "https://photos.app.goo.gl/G4UaWGAJUXKpyDhx8"
+        }
       ],
       "discrepancy": null
     },
@@ -362,14 +467,24 @@
       "type_description": "1 bed / 1 bath, 2nd floor",
       "monthly_rent": 4200,
       "previous_rent": null,
-      "highlights": ["2nd floor", "AC", "Hardwood floors", "Downtown location (per album title)"],
+      "highlights": [
+        "2nd floor",
+        "AC",
+        "Hardwood floors",
+        "Downtown location (per album title)"
+      ],
       "notes": "24 photos available.",
       "has_photos": true,
       "photo_count": 24,
       "collage": "collages/545-2a.jpg",
-      "gallery_folders": ["545_2A"],
+      "gallery_folders": [
+        "545_2A"
+      ],
       "album_links": [
-        { "label": "545#2A Forest: 1 bed / 1 bath", "url": "https://photos.app.goo.gl/4ojs2RE2ifarjGoy7" }
+        {
+          "label": "545#2A Forest: 1 bed / 1 bath",
+          "url": "https://photos.app.goo.gl/4ojs2RE2ifarjGoy7"
+        }
       ],
       "discrepancy": null
     },
@@ -384,7 +499,9 @@
       "type_description": "1 bed / 1 bath",
       "monthly_rent": 4200,
       "previous_rent": null,
-      "highlights": ["1 bed / 1 bath"],
+      "highlights": [
+        "1 bed / 1 bath"
+      ],
       "notes": "Mentioned on 4 Dec; left out of 21 Dec photo email.",
       "has_photos": false,
       "photo_count": 0,
@@ -404,15 +521,30 @@
       "type_description": "1 bed / 1 bath one-level townhouse with courtyard",
       "monthly_rent": 4500,
       "previous_rent": null,
-      "highlights": ["One-level townhouse", "Private courtyard", "Carport (#1)", "Hardwood & granite (#11)", "AC"],
+      "highlights": [
+        "One-level townhouse",
+        "Private courtyard",
+        "Carport (#1)",
+        "Hardwood & granite (#11)",
+        "AC"
+      ],
       "notes": "Two separate albums covering #1 (21 photos) and #11 (18 photos).",
       "has_photos": true,
       "photo_count": 39,
       "collage": "collages/555-1br.jpg",
-      "gallery_folders": ["555_1br_a", "555_1br_b"],
+      "gallery_folders": [
+        "555_1br_a",
+        "555_1br_b"
+      ],
       "album_links": [
-        { "label": "555#1 Forest: 1 bed townhouse", "url": "https://photos.app.goo.gl/qSdgLhtBdFAB5uMo7" },
-        { "label": "555#11 Forest: 1 bed townhouse", "url": "https://photos.app.goo.gl/ykMt9EqxhXZ6UhTg7" }
+        {
+          "label": "555#1 Forest: 1 bed townhouse",
+          "url": "https://photos.app.goo.gl/qSdgLhtBdFAB5uMo7"
+        },
+        {
+          "label": "555#11 Forest: 1 bed townhouse",
+          "url": "https://photos.app.goo.gl/ykMt9EqxhXZ6UhTg7"
+        }
       ],
       "discrepancy": null
     },
@@ -427,14 +559,23 @@
       "type_description": "Small 2 bed / 1 bath, 2nd floor",
       "monthly_rent": 4500,
       "previous_rent": null,
-      "highlights": ["2 bedrooms", "2nd floor", "Lowest-priced 2-bedroom option"],
+      "highlights": [
+        "2 bedrooms",
+        "2nd floor",
+        "Lowest-priced 2-bedroom option"
+      ],
       "notes": "17 photos available.",
       "has_photos": true,
       "photo_count": 17,
       "collage": "collages/545-2b.jpg",
-      "gallery_folders": ["545_2B"],
+      "gallery_folders": [
+        "545_2B"
+      ],
       "album_links": [
-        { "label": "545#2B Forest: 2 bed / 1 bath", "url": "https://photos.app.goo.gl/T5DwbVhZ5j2f2adS8" }
+        {
+          "label": "545#2B Forest: 2 bed / 1 bath",
+          "url": "https://photos.app.goo.gl/T5DwbVhZ5j2f2adS8"
+        }
       ],
       "discrepancy": null
     },
@@ -449,16 +590,36 @@
       "type_description": "2 bed one-level townhouse with courtyard (#3 & #7: 1.5 bath; #5: 2 bath)",
       "monthly_rent": 5200,
       "previous_rent": null,
-      "highlights": ["One-level townhouse", "Private courtyard", "Carport (#3)", "Hardwood (#7)", "Bunk beds visible in #3 & #5", "AC"],
+      "highlights": [
+        "One-level townhouse",
+        "Private courtyard",
+        "Carport (#3)",
+        "Hardwood (#7)",
+        "Bunk beds visible in #3 & #5",
+        "AC"
+      ],
       "notes": "Albums for #3 (15 photos), #5 (53 photos), and #7 (33 photos). Good for colleagues sharing or needing extra space.",
       "has_photos": true,
       "photo_count": 101,
       "collage": "collages/555-2br.jpg",
-      "gallery_folders": ["555_2br_a", "555_2br_b", "555_2br_c"],
+      "gallery_folders": [
+        "555_2br_a",
+        "555_2br_b",
+        "555_2br_c"
+      ],
       "album_links": [
-        { "label": "555#3 Forest: 2 bed townhouse", "url": "https://photos.app.goo.gl/STNKPbM4SmEqzmR97" },
-        { "label": "555#5 Forest: 2 bed townhouse", "url": "https://photos.app.goo.gl/T2Y4woHf4J3w9fUBA" },
-        { "label": "555#7 Forest: 2 bed townhouse (also linked for #9)", "url": "https://photos.app.goo.gl/JNQaMqCm3JnPrqjB9" }
+        {
+          "label": "555#3 Forest: 2 bed townhouse",
+          "url": "https://photos.app.goo.gl/STNKPbM4SmEqzmR97"
+        },
+        {
+          "label": "555#5 Forest: 2 bed townhouse",
+          "url": "https://photos.app.goo.gl/T2Y4woHf4J3w9fUBA"
+        },
+        {
+          "label": "555#7 Forest: 2 bed townhouse (also linked for #9)",
+          "url": "https://photos.app.goo.gl/JNQaMqCm3JnPrqjB9"
+        }
       ],
       "discrepancy": "Link sent for #9 is a duplicate of the #7 album; no separate album for #9."
     },
@@ -473,14 +634,24 @@
       "type_description": "Large 2 bed / 2 bath, newly remodeled modern kitchen",
       "monthly_rent": 5200,
       "previous_rent": 6000,
-      "highlights": ["2 full baths", "Newly remodeled modern kitchen", "55 photos", "Two beds visible in living room"],
+      "highlights": [
+        "2 full baths",
+        "Newly remodeled modern kitchen",
+        "55 photos",
+        "Two beds visible in living room"
+      ],
       "notes": "Quoted at $5,200/mo on 21 Dec (was $6,000/mo on 4 Dec).",
       "has_photos": true,
       "photo_count": 55,
       "collage": "collages/1001-a.jpg",
-      "gallery_folders": ["1001_A"],
+      "gallery_folders": [
+        "1001_A"
+      ],
       "album_links": [
-        { "label": "1001#A Cowper: 2 bed / 2 bath", "url": "https://photos.app.goo.gl/GvbAZbFtjv9RVzov7" }
+        {
+          "label": "1001#A Cowper: 2 bed / 2 bath",
+          "url": "https://photos.app.goo.gl/GvbAZbFtjv9RVzov7"
+        }
       ],
       "discrepancy": "Rent changed from $6,000 (4 Dec) to $5,200 (21 Dec) without explanation."
     },
@@ -495,14 +666,25 @@
       "type_description": "Large 2 bed / 1 bath with private washer/dryer",
       "monthly_rent": 5500,
       "previous_rent": null,
-      "highlights": ["Private washer/dryer", "Parking (per album title)", "AC", "Hardwood floors", "Downtown location"],
+      "highlights": [
+        "Private washer/dryer",
+        "Parking (per album title)",
+        "AC",
+        "Hardwood floors",
+        "Downtown location"
+      ],
       "notes": "Highest-priced option, includes in-unit private laundry.",
       "has_photos": true,
       "photo_count": 24,
       "collage": "collages/545-1.jpg",
-      "gallery_folders": ["545_1"],
+      "gallery_folders": [
+        "545_1"
+      ],
       "album_links": [
-        { "label": "545#1 Forest: 2 bed / 1 bath", "url": "https://photos.app.goo.gl/ivHrgtndVfPss2P36" }
+        {
+          "label": "545#1 Forest: 2 bed / 1 bath",
+          "url": "https://photos.app.goo.gl/ivHrgtndVfPss2P36"
+        }
       ],
       "discrepancy": null
     }
