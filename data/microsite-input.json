@@ -22,7 +22,10 @@
       "Wi-Fi",
       "TV",
       "Heating",
-      "Air conditioning (AC)"
+      "Air conditioning (AC)",
+      "Linens",
+      "Towels",
+      "Kitchen basics"
     ],
     "landlord_quote": {
       "text": "Here are the pictures links for some group of apartments, all apartments are complete furnished with fully equipped kitchen, rent include all utilities water electric & gas and garbage, WiFi, TV, heating and AC",
@@ -699,25 +702,46 @@
       "detail": "Not priced separately; no photos sent."
     }
   ],
-  "clarification_questions": {
-    "for_landlord": [
-      "Which units are currently available, and on what dates? Can several units be held together for a group of colleagues?",
-      "Are monthly rents prorated for shorter stays? What is the minimum stay, and are weekly or nightly rates offered?",
-      "Are there any additional charges on top of rent (security deposit, cleaning fee, transient/occupancy taxes)? Are linens, towels, and kitchen basics included?",
-      "What are the cancellation and early-departure terms?",
-      "Please send photos for 225 Ramona, 465 Oxford #A & #B, 543#A, and 555#9, plus details and pricing for 359–357 Hawthorne Ave and 1005#5.",
-      "Please confirm whether 1005#9 and 500#2 are studios or true 1-bedroom layouts.",
-      "How many people can each unit sleep, and what are the bed sizes? Are the bunk beds in the 555 townhouses extra sleeping space?",
-      "Is parking included for every unit, how many spaces per unit, and which units have a carport?",
-      "What is the laundry setup (in-unit, shared on-site, or nearby) for each unit?",
-      "How far is each address from downtown Palo Alto, Palo Alto Caltrain station, and the office colleagues will visit?",
-      "Can Forest Apartments invoice the company directly, provide a signed W-9, and accept ACH/wire (or only Zelle/check)?",
-      "What are the check-in / check-out times and key handover process?"
-    ],
-    "for_travel_desk_or_harsh": [
-      "Which office or client site should be used to judge commute distance?",
-      "Should units without photos yet (225 Ramona, 465 Oxford, Hawthorne) remain on the shortlist?",
-      "Will colleagues typically book full-month stays or shorter trips (1–2 weeks)?"
-    ]
-  }
+  "booking_guidelines": [
+    {
+      "title": "Minimum Stay & Pricing",
+      "text": "Best for stays of 1 month or longer (with small incremental extensions). Monthly rents are not prorated—shorter stays carry a premium, so trips under a month should be booked via Airbnb."
+    },
+    {
+      "title": "Availability",
+      "text": "Unit availability is confirmed directly with Kathy at the time of booking."
+    },
+    {
+      "title": "Included in Rent",
+      "text": "Fully furnished, equipped kitchen, linens, towels, kitchen basics, all utilities (water, electricity, gas, garbage), Wi-Fi, TV, heating, and AC."
+    },
+    {
+      "title": "Additional Fees",
+      "text": "A cleaning fee applies on top of the monthly rent."
+    },
+    {
+      "title": "Corporate Invoicing",
+      "text": "Forest Apartments can invoice the company directly."
+    },
+    {
+      "title": "Location",
+      "text": "All properties are close to the Palo Alto office."
+    },
+    {
+      "title": "Parking",
+      "text": "Available for every unit—either an allocated/carport space or street parking."
+    },
+    {
+      "title": "Laundry",
+      "text": "Every unit has laundry access (in-unit/attached or shared depending on the unit)."
+    },
+    {
+      "title": "Check-in & Check-out",
+      "text": "Flexible; coordinate timing directly with Kathy."
+    },
+    {
+      "title": "Cancellation & Early Departure",
+      "text": "Confirm cancellation and early-departure terms with Kathy when booking."
+    }
+  ]
 }

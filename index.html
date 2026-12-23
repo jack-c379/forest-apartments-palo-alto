@@ -42,6 +42,11 @@ h1{font-size:clamp(30px,6vw,52px);line-height:1.08;margin:0 0 14px;font-weight:7
 .contact .btns{display:flex;gap:8px;flex-wrap:wrap}
 .contact a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:7px 14px;font-size:14px}
 .contact a:hover{background:rgba(255,255,255,.12)}
+.guide{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:700px){.guide{grid-template-columns:repeat(2,1fr)}}
+.g{background:var(--card);border-left:4px solid var(--green2);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow)}
+.g h3{margin:0 0 4px;font-size:18px;color:var(--green)}
+.g p{margin:0;font-size:15px}
 .incl{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 4px}
 .chip{background:#E7EFE8;color:var(--green);border-radius:999px;padding:4px 11px;font-size:13px}
 section{padding:28px 0}
@@ -138,7 +143,7 @@ footer{padding:30px 0 110px;color:var(--muted);font-size:13px;border-top:1px sol
 <body>
 <header class="top"><div class="wrap">
   <div class="brand"><div class="logo"></div><div><b>Forest Apartments</b><span>Palo Alto travel housing</span></div></div>
-  <nav><a href="#browse">Browse Units</a><a href="#compare">Compare</a><a href="#questions">Follow-Up Questions</a></nav>
+  <nav><a href="#browse">Browse Units</a><a href="#compare">Compare</a><a href="#booking">Booking Info</a></nav>
 </div></header>
 
 <main class="wrap">
@@ -187,14 +192,10 @@ footer{padding:30px 0 110px;color:var(--muted);font-size:13px;border-top:1px sol
     <div class="tablewrap"><table id="utable" style="min-width:420px"><thead><tr><th>Option</th><th>Status</th></tr></thead><tbody></tbody></table></div>
   </section>
 
-  <section id="questions">
-    <h2>Clarification questions for Kathy</h2>
-    <p class="sub">Tick questions as they are answered. The checklist is saved in this browser only.</p>
-    <ul class="q" id="qs"></ul>
-    <div class="emailbox"><button class="btn" id="copyemail">Copy follow-up email draft</button><button class="btn ghost" id="showemail">Preview draft</button></div>
-    <pre id="emailpreview" style="display:none;white-space:pre-wrap;background:var(--card);padding:14px;border-radius:12px;margin-top:12px;font:14px/1.5 inherit"></pre>
-    <h3 style="margin-top:28px">Internal decisions for the travel desk</h3>
-    <ul class="q internal" id="iq"></ul>
+  <section id="booking">
+    <h2>Booking &amp; Stay Guidelines</h2>
+    <p class="sub">Confirmed terms for booking Forest Apartments for colleagues.</p>
+    <div class="guide" id="guide"></div>
   </section>
 
   <footer id="footer"></footer>
@@ -229,7 +230,7 @@ function init(){
   $('#contact').innerHTML = '<h3>' + esc(L.name) + '</h3><p>' + esc(L.company) + ' · landlord contact</p><div class="btns"><a href="tel:' + esc(L.phone.replace(/[^\d+]/g,'')) + '">Call ' + esc(L.phone) + '</a><a href="mailto:' + esc(L.email) + '">Email ' + esc(L.email) + '</a></div>';
   const rents = units.map(u=>u.monthly_rent), lo = Math.min(...rents), hi = Math.max(...rents);
   const withPhotos = units.filter(u=>u.has_photos).length;
-  $('#stats').innerHTML = [[''+units.length,'priced options'],[money(lo)+'–'+money(hi),'per month'],[''+withPhotos,'with photo galleries'],['All included','utilities, Wi-Fi, TV, heating & AC']].map(s=>'<div class="stat"><b>'+s[0]+'</b><span>'+s[1]+'</span></div>').join('');
+  $('#stats').innerHTML = [[''+units.length,'priced options'],[money(lo)+'–'+money(hi),'per month'],[''+withPhotos,'with photo galleries'],['All included','utilities, Wi-Fi, TV, AC, linens & towels']].map(s=>'<div class="stat"><b>'+s[0]+'</b><span>'+s[1]+'</span></div>').join('');
   $('#incl').innerHTML = '<span style="font-size:13px;color:var(--muted);align-self:center;margin-right:4px">Included in rent:</span>' + meta.included_in_rent.map(i=>'<span class="chip">'+esc(i)+'</span>').join('');
 
   const cats = ['All','Studio','1 Bedroom','2 Bedroom','Layout TBD'];
@@ -248,14 +249,7 @@ function init(){
   renderTable();
   $('#utable tbody').innerHTML = D.unpriced_or_incomplete.map(o=>'<tr><td><b>'+esc(o.option)+'</b></td><td>'+esc(o.detail)+'</td></tr>').join('');
 
-  let checked = {}; try { checked = JSON.parse(localStorage.getItem('fa_checks')||'{}'); } catch(e){}
-  const qlist = (arr, pre) => arr.map((q,i)=>{ const k=pre+i; return '<li class="'+(checked[k]?'done':'')+'"><input type="checkbox" data-k="'+k+'" '+(checked[k]?'checked':'')+'><span>'+esc(q)+'</span></li>'; }).join('');
-  $('#qs').innerHTML = qlist(D.clarification_questions.for_landlord, 'q');
-  $('#iq').innerHTML = qlist(D.clarification_questions.for_travel_desk_or_harsh, 'i');
-  document.querySelectorAll('.q input').forEach(cb => cb.onchange = () => { checked[cb.dataset.k]=cb.checked; cb.closest('li').classList.toggle('done',cb.checked); try{localStorage.setItem('fa_checks',JSON.stringify(checked));}catch(e){} });
-  $('#emailpreview').textContent = emailDraft();
-  $('#showemail').onclick = () => { const p=$('#emailpreview'); p.style.display = p.style.display==='none'?'block':'none'; };
-  $('#copyemail').onclick = copyEmail;
+  $('#guide').innerHTML = (D.booking_guidelines||[]).map(g=>'<div class="g"><h3>'+esc(g.title)+'</h3><p>'+esc(g.text)+'</p></div>').join('');
 
   $('#grid').onclick = onGridClick;
   $('#cbar').onclick = e => {};
@@ -367,16 +361,6 @@ function renderTable(){
 }
 document.querySelectorAll('#ptable th.sortable').forEach(th => th.onclick = () => { const k=th.dataset.k; if (tsort.k===k) tsort.dir*=-1; else tsort={k,dir:1}; renderTable(); });
 
-function emailDraft(){
-  const L = D.meta.landlord;
-  return 'To: ' + L.name + ' <' + L.email + '>\nSubject: Re: apartment pricing — follow-up questions\n\nHi Kathy,\n\nThank you for sending the apartment options and photo links. Before we plan stays for our colleagues, could you help with a few questions?\n\n' +
-    D.clarification_questions.for_landlord.map((q,i)=>(i+1)+'. '+q).join('\n') + '\n\nThank you,\nHarsh';
-}
-async function copyEmail(){
-  const txt = emailDraft();
-  try { await navigator.clipboard.writeText(txt); toast('Follow-up email draft copied'); }
-  catch(e){ const ta=document.createElement('textarea'); ta.value=txt; document.body.appendChild(ta); ta.select(); let ok=false; try{ok=document.execCommand('copy');}catch(_){} ta.remove(); if (ok) toast('Follow-up email draft copied'); else { $('#emailpreview').style.display='block'; toast('Copy failed — draft shown below'); } }
-}
 </script>
 </body>
 </html>
